@@ -60,7 +60,7 @@ class Paddle {
             this.y -= this.speed; 
         } else if (direction === 'down' && this.y + this.height < canvas.height) { 
             this.y += this.speed; 
-        } 
+        }
     } 
 
     autoMove(ball) { 

@@ -4,7 +4,8 @@ body {
     align-items: center; 
     height: 100vh; 
     background-color: #fff6f8; 
-} 
+}
+
 
 canvas { 
     border: 2px solid #ffbcbc; 
